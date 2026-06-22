@@ -1,0 +1,49 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# ChromaDB Database
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# API Keys (never commit these!)
+*api_key*
+*API_KEY*
+secrets.txt
+
+# Made with Bob

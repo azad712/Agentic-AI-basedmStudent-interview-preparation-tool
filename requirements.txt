@@ -1,0 +1,12 @@
+streamlit
+chromadb
+sentence-transformers
+langchain
+langchain-text-splitters
+langchain-groq
+pandas
+openpyxl
+pymupdf
+pdfplumber
+pyngrok
+groq>=0.30.0,<1.0.0
